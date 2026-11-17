@@ -11,6 +11,18 @@
 
 const citaty = [
   {
+    citat: "The key to making money in stocks is not to get scared out of them. This point " +
+           "cannot be overemphasized. [...] all this good information is useless without " +
+           "the willpower, and in stocks, it is the gut and not the head that determines " +
+           "the results.",
+    autor: "Barry Ritholtz",
+    komentar: "Vědět, co je potřeba udělat, je jedna věc. Skutečně to udělat je úplně " +
+              "jiná disciplína. Všechny ty knihy o tom, jak vybírat akcie nebo najít " +
+              "vítězný fond, jsou k ničemu, pokud chybí žaludek a emoční připravenost " +
+              "danou informaci v tu správnou chvíli použít. V investování nakonec " +
+              "nerozhoduje hlava, ale schopnost vydržet."
+  },
+  {
     citat: "It takes 20 years to build a reputation and five minutes to ruin it. If you " +
            "think about that, you'll do things differently.",
     autor: "Warren Buffett",
