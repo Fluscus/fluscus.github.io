@@ -11,6 +11,23 @@
 
 const citaty = [
   {
+    citat: "We all hope for a fairytale ending. Here's how mine went: Lost my last singles. " +
+           "Lost my last doubles. Lost my last team event. Lost my voice during the week. " +
+           "Lost my job.",
+    autor: "Roger Federer (Instagram po konci poslední sezóny)",
+    komentar: "Je dobré skončit na vrcholu – problém je, že ten vrchol se dá rozpoznat jen " +
+              "zpětně. Stojíš tak před volbou: buď počkáš a připustíš si riziko, že přijdeš " +
+              "o část slávy nebo výsledků, které sis do té doby vybudoval, nebo skončíš " +
+              "dřív a smíříš se s tím, že se nikdy nedozvíš, jestli bys mohl pokračovat " +
+              "dál a být ještě úspěšnější.<br><br>" +
+              "Federer tohle přijal s nadhledem, a to je podle mě spíš výjimka – většina " +
+              "lidí se s takovým koncem nevyrovná tak snadno. V investování je to podobné " +
+              "u portfolio manažerů, nebo když nám vyjde investice, která neúměrně " +
+              "vyrostla: otázka, kdy prodat a „skončit na vrcholu“, nemá jasnou odpověď, a " +
+              "smířit se s tím, že jsme prodali příliš brzy nebo příliš pozdě, je stejně " +
+              "těžké jako u sportovní kariéry."
+  },
+  {
     citat: "The key to making money in stocks is not to get scared out of them. This point " +
            "cannot be overemphasized. [...] all this good information is useless without " +
            "the willpower, and in stocks, it is the gut and not the head that determines " +
