@@ -11,6 +11,15 @@
 
 const citaty = [
   {
+    citat: "Your personal experiences with money make up maybe 0.000001% of what’s happened " +
+           "in the world but maybe 80% of how you think the world works.",
+    autor: "Morgan Housel",
+    komentar: "Máme pocit, že jsme už ve finančním světě zažili hodně – bohužel to " +
+              "nejspíš není pravda. Měli bychom zůstat pokorní i tehdy, když se nám něco " +
+              "daří, a nenechat si od toho narůst sebevědomí a ego. Spíš přijmout, že za " +
+              "úspěchem možná stojí hlavně štěstí."
+  },
+  {
     citat: "We all hope for a fairytale ending. Here's how mine went: Lost my last singles. " +
            "Lost my last doubles. Lost my last team event. Lost my voice during the week. " +
            "Lost my job.",
