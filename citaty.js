@@ -11,6 +11,25 @@
 
 const citaty = [
   {
+    citat: "If you are taking more risk, it doesn't mean you are guaranteed to get more reward.",
+    autor: "Damien Jordan",
+    komentar: "V investování se často říká, že čím víc rizika podstoupíš, tím vyšší výnos " +
+              "můžeš čekat. Jenže to není pravda – očekávaná hodnota (expected value) u " +
+              "extrémně rizikových aktiv nemusí být vyšší než u konzervativních.<br><br>" +
+              "Objektivně je přitom hrozně těžké říct, co je lepší: třeba jestli se " +
+              "vyplatí pravidelně investovat (DCA) do bitcoinu, nebo do S&P 500. Je to " +
+              "otázka, na kterou podle mě nejde odpovědět jednoznačně – dá se na ni ale " +
+              "připravit. Nechápu to černobílé přesvědčení, se kterým se o tohle lidi " +
+              "přou – buď jedno, nebo druhé, žádná jiná možnost. Za mě: z historických " +
+              "dat jsou akcie dlouhodobě výkonná třída aktiv, zatímco u bitcoinu tak " +
+              "dlouhou historii prostě nemáme. Těžko se z toho dá vyvodit jednoznačný " +
+              "závěr.<br><br>" +
+              "A do velké míry jde i o štěstí, co nakonec bude performovat líp – a to je " +
+              "přesně to, co spousta lidí nechápe: jak velkou roli hraje v životě štěstí, " +
+              "a že je lepší se připravit na různé scénáře, než vsadit na jeden jistý " +
+              "názor."
+  },
+  {
     citat: "Your personal experiences with money make up maybe 0.000001% of what’s happened " +
            "in the world but maybe 80% of how you think the world works.",
     autor: "Morgan Housel",
